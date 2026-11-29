@@ -1,0 +1,15 @@
+version: "2"
+services:
+  mealie:
+    image: ghcr.io/mealie-recipes/mealie:latest
+    container_name: mealie
+    restart: unless-stopped
+    environment:
+      ALLOW_SIGNUP: "false"
+      TZ: Europe/Brussels
+    ports:
+      - "127.0.0.1:9925:9000"
+    volumes:
+      - mealie_data:/app/data
+volumes:
+  mealie_data:
