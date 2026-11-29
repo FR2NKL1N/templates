@@ -1,0 +1,14 @@
+version: "2"
+services:
+  stirling-pdf:
+    image: frooodle/s-pdf:latest
+    container_name: stirling-pdf
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8085:8080"
+    volumes:
+      - stirling_configs:/configs
+      - stirling_tessdata:/usr/share/tessdata
+volumes:
+  stirling_configs:
+  stirling_tessdata:
