@@ -1,0 +1,15 @@
+version: "2"
+services:
+  linkding:
+    image: sissbruecker/linkding:latest
+    container_name: linkding
+    restart: unless-stopped
+    environment:
+      LD_SUPERUSER_NAME: ${LD_SUPERUSER_NAME}
+      LD_SUPERUSER_PASSWORD: ${LD_SUPERUSER_PASSWORD}
+    ports:
+      - "127.0.0.1:9091:9090"
+    volumes:
+      - linkding_data:/etc/linkding/data
+volumes:
+  linkding_data:
