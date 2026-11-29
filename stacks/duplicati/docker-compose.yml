@@ -5,8 +5,8 @@ services:
     container_name: duplicati
     restart: unless-stopped
     environment:
-      SETTINGS_ENCRYPTION_KEY: "CHANGE_ME_BEFORE_USE"
-      DUPLICATI__WEBSERVICE_PASSWORD: "CHANGE_ME_BEFORE_USE"
+      SETTINGS_ENCRYPTION_KEY: ${SETTINGS_ENCRYPTION_KEY}
+      DUPLICATI__WEBSERVICE_PASSWORD: ${DUPLICATI__WEBSERVICE_PASSWORD}
     ports:
       - "127.0.0.1:8200:8200"
     volumes:
