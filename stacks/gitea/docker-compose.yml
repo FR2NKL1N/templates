@@ -1,0 +1,17 @@
+version: "2"
+services:
+  gitea:
+    image: gitea/gitea:1
+    container_name: gitea
+    restart: unless-stopped
+    environment:
+      USER_UID: "1000"
+      USER_GID: "1000"
+      GITEA__database__DB_TYPE: sqlite3
+    ports:
+      - "127.0.0.1:3002:3000"
+      - "127.0.0.1:2222:22"
+    volumes:
+      - gitea_data:/data
+volumes:
+  gitea_data:
