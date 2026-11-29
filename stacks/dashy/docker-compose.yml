@@ -1,0 +1,12 @@
+version: "2"
+services:
+  dashy:
+    image: lissy93/dashy:latest
+    container_name: dashy
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4000:8080"
+    volumes:
+      - dashy_data:/app/user-data
+volumes:
+  dashy_data:
