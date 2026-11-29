@@ -1,0 +1,521 @@
+{
+  "version": "2",
+  "templates": [
+    {
+      "type": 3,
+      "title": "Uptime Kuma",
+      "description": "Service uptime checks and status pages",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "monitoring"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/uptime-kuma/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Homepage",
+      "description": "Customisable dashboard for your self-hosted services",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "dashboards"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/homepage/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "IT Tools",
+      "description": "Handy utilities for developers and IT work",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "utilities"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/it-tools/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "File Browser",
+      "description": "Web-based file manager with persistent storage",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "storage"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/filebrowser/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Gitea",
+      "description": "Lightweight self-hosted Git service",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "development"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/gitea/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "n8n",
+      "description": "Workflow automation platform",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "automation"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/n8n/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "N8N_ENCRYPTION_KEY",
+          "label": "Encryption key (generate a long random value)"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "Grafana",
+      "description": "Metrics dashboards and visualisation",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "monitoring"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/grafana/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "GRAFANA_ADMIN_PASSWORD",
+          "label": "Grafana admin password"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "Prometheus",
+      "description": "Time-series metrics collection and monitoring",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "monitoring"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/prometheus/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Jellyfin",
+      "description": "Self-hosted media server",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "media"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/jellyfin/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "FreshRSS",
+      "description": "Self-hosted RSS feed aggregator",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "productivity"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/freshrss/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Linkding",
+      "description": "Self-hosted bookmark manager",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "productivity"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/linkding/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "LD_SUPERUSER_NAME",
+          "label": "Initial admin username"
+        },
+        {
+          "name": "LD_SUPERUSER_PASSWORD",
+          "label": "Initial admin password"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "MinIO",
+      "description": "S3-compatible object storage",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "storage"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/minio/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "MINIO_ROOT_USER",
+          "label": "MinIO admin username"
+        },
+        {
+          "name": "MINIO_ROOT_PASSWORD",
+          "label": "MinIO admin password (at least 8 characters)"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "code-server",
+      "description": "VS Code in the browser",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "development"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/code-server/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "PASSWORD",
+          "label": "Access password"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "Stirling PDF",
+      "description": "Self-hosted PDF tools",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "utilities"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/stirling-pdf/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Mealie",
+      "description": "Recipe manager and meal planner",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "productivity"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/mealie/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "changedetection.io",
+      "description": "Monitor websites for content changes",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "automation"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/changedetection/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Duplicati",
+      "description": "Web-based backup client",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "backup"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/duplicati/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Actual Budget",
+      "description": "Personal budgeting application",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "productivity"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/actualbudget/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "SearXNG",
+      "description": "Privacy-respecting metasearch engine",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "privacy"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/searxng/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Nginx",
+      "description": "Lightweight web server",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "web"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/nginx/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Caddy",
+      "description": "Web server with automatic HTTPS support",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "web"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/caddy/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Whoami",
+      "description": "Tiny diagnostic web service for testing routes",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "development"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/whoami/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "PostgreSQL",
+      "description": "Relational database server",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "database"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/postgresql/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "POSTGRES_USER",
+          "label": "Database username",
+          "default": "appuser"
+        },
+        {
+          "name": "POSTGRES_PASSWORD",
+          "label": "Database password"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "MariaDB",
+      "description": "MySQL-compatible relational database",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "database"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/mariadb/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "MARIADB_ROOT_PASSWORD",
+          "label": "MariaDB root password"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "Redis",
+      "description": "In-memory data store and cache",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "database"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/redis/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "MongoDB",
+      "description": "Document-oriented database",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "database"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/mongodb/docker-compose.yml"
+      },
+      "env": [
+        {
+          "name": "MONGO_INITDB_ROOT_USERNAME",
+          "label": "MongoDB root username",
+          "default": "admin"
+        },
+        {
+          "name": "MONGO_INITDB_ROOT_PASSWORD",
+          "label": "MongoDB root password"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "title": "Adminer",
+      "description": "Lightweight database administration interface",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "database"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/adminer/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "phpMyAdmin",
+      "description": "Web interface for MySQL and MariaDB",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "database"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/phpmyadmin/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Nginx Proxy Manager",
+      "description": "Manage reverse proxy hosts and certificates",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "web"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/nginx-proxy-manager/docker-compose.yml"
+      }
+    },
+    {
+      "type": 3,
+      "title": "Dashy",
+      "description": "Customisable self-hosted start page",
+      "note": "This template binds its web ports to 127.0.0.1 on the VPS. Access it through an SSH tunnel. Review the Compose file and set strong credentials before deployment.",
+      "categories": [
+        "dashboards"
+      ],
+      "platform": "linux",
+      "administrator_only": true,
+      "repository": {
+        "url": "https://github.com/FR2NKL1N/templates",
+        "stackfile": "stacks/dashy/docker-compose.yml"
+      }
+    }
+  ]
+}
