@@ -1,0 +1,12 @@
+version: "2"
+services:
+  actualbudget:
+    image: actualbudget/actual-server:latest
+    container_name: actualbudget
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5006:5006"
+    volumes:
+      - actualbudget_data:/data
+volumes:
+  actualbudget_data:
