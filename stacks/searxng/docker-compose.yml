@@ -1,0 +1,14 @@
+version: "2"
+services:
+  searxng:
+    image: searxng/searxng:latest
+    container_name: searxng
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8086:8080"
+    volumes:
+      - searxng_config:/etc/searxng
+      - searxng_cache:/var/cache/searxng
+volumes:
+  searxng_config:
+  searxng_cache:
