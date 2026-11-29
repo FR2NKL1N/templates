@@ -1,0 +1,19 @@
+version: "2"
+services:
+  duplicati:
+    image: duplicati/duplicati:latest
+    container_name: duplicati
+    restart: unless-stopped
+    environment:
+      SETTINGS_ENCRYPTION_KEY: "CHANGE_ME_BEFORE_USE"
+      DUPLICATI__WEBSERVICE_PASSWORD: "CHANGE_ME_BEFORE_USE"
+    ports:
+      - "127.0.0.1:8200:8200"
+    volumes:
+      - duplicati_config:/data
+      - duplicati_backups:/backups
+      - duplicati_source:/source:ro
+volumes:
+  duplicati_config:
+  duplicati_backups:
+  duplicati_source:
