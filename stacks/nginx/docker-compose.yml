@@ -1,0 +1,12 @@
+version: "2"
+services:
+  nginx:
+    image: nginx:stable
+    container_name: nginx
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8087:80"
+    volumes:
+      - nginx_html:/usr/share/nginx/html:ro
+volumes:
+  nginx_html:
