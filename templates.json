@@ -292,7 +292,17 @@
       "repository": {
         "url": "https://github.com/FR2NKL1N/templates",
         "stackfile": "stacks/duplicati/docker-compose.yml"
-      }
+      },
+      "env": [
+        {
+          "name": "SETTINGS_ENCRYPTION_KEY",
+          "label": "Settings encryption key (generate a long random value)"
+        },
+        {
+          "name": "DUPLICATI__WEBSERVICE_PASSWORD",
+          "label": "Web interface password"
+        }
+      ]
     },
     {
       "type": 3,
